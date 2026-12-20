@@ -27,7 +27,7 @@ class Solution(object):
         return profit
 
 
-prices=list(map(int,input("Enter  price of a  stock on the ith day: ").split()))c
+prices=list(map(int,input("Enter  price of a  stock on the ith day: ").split()))
 obj=Solution()
 result=obj.stock(prices)
 print(result)
